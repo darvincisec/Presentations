@@ -1,9 +1,5 @@
 # Presentations
 
-Slides from conference talks presented with [Vikas Gupta](https://github.com/su-vikas), plus the SINCON 2026 talk.
-
-Source for the earlier joint talks: [su-vikas/Presentations](https://github.com/su-vikas/Presentations).
-
 - **SINCON 2026**: Beyond WebAuthn — Reverse Engineering Google Passkeys on Android (with Akshay Jain)
   - [Slides](Sincon2026.BeyondWebAuthnPasskeys.pdf)
 
