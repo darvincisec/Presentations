@@ -2,7 +2,7 @@
 
 Security Conference Talks
 
-- **SINCON 2026**: [Beyond WebAuthn: Reverse Engineering Google Passkeys on Android](https://www.infosec-city.com/schedule/sin26-con) (with Akshay Jain)
+- **SINCON 2026**: [Beyond WebAuthn: Reverse Engineering Google Passkeys on Android](https://www.infosec-city.com/schedule/sin26-con) (with [Akshay Jain](https://github.com/AkshayJainG))
   - [Slides](Sincon2026.BeyondWebAuthnPasskeys.pdf)
   - Demo videos:
     - [Registration and sign-in](demos/Sincon2026.Passkey-RegAuth.mp4)
